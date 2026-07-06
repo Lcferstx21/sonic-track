@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Unity generated files
+sysinfo.txt
+*.stackdump
+
+# IDE generated files
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider / JetBrains
+.idea/
+
+# Visual Studio Code local history
+.history/
+
+# Crash reports
+[Cc]rash[Rr]eports/
+
+# Third-party package samples that are not part of the portfolio project
+Assets/Plugin/OpenCVForUnity/
+Assets/Plugin/OpenCVForUnity/Examples/
+Assets/Plugin/TextMesh Pro/Examples & Extras/
+Assets/Ardity/Scenes/
+Assets/Ardity/Scripts/Samples/
+
+# Builds and archives
+*.apk
+*.aab
+*.ipa
+*.app
+*.xcarchive
